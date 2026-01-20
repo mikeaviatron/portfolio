@@ -100,29 +100,7 @@ Place these files inside the `public/` folder:
 🐙 GitHub: [https://github.com/mikeaviatron](https://github.com/mikeaviatron)
 🌐 Portfolio: [https://mukund-nikhil.vercel.app/](https://mukund-nikhil.vercel.app/)
 
----
 
-## ⭐ Support
-
-If you like this portfolio, consider giving the repo a ⭐ on GitHub.
-
-````
-
----
-
-### ✅ Now README add kaise kare?
-Project folder me:
-
-```bash
-notepad README.md
-````
-
-Paste → Save
-
-Then:
-
-```bash
-git add README.md
 git commit -m "Add README"
 git push
 
